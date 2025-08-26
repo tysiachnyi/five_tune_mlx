@@ -1,0 +1,4 @@
+mlx-lm
+pandas
+huggingface_hub
+huggingface_hub[cli]

@@ -1,0 +1,6 @@
+dataset/
+.venv
+adapters/
+__pycache__/
+data/
+.env
